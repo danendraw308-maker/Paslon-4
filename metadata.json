@@ -1,0 +1,8 @@
+{
+  "name": "Paslon 4 #Chance — Visi, Misi & Program Kerja",
+  "description": "Website resmi kampanye Paslon 4 (#Chance): Visi, Misi Semangat DIVERSE, dan Program Kerja Unggulan (Prestasi Hub, Ruang Kita, Dress-Up Day, Splash Clash).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
